@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Projet DATA304 ---
+data/
+outputs/
+checkpoints/
+*.pt
+*.npy
+.DS_Store
