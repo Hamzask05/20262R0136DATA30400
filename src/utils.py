@@ -53,3 +53,15 @@ def recall_at_k(run, gold, k=10):
     """
     hits = [1 if gold[qid] in run[qid][:k] else 0 for qid in gold]
     return sum(hits) / len(hits)
+
+
+
+def make_val_split(train, n_val=2000, seed=42):
+    """Same shuffled split in every notebook: (val, train_part, val_gold)."""
+    rng = random.Random(seed)
+    train_shuffled = train.copy()
+    rng.shuffle(train_shuffled)
+    val = train_shuffled[:n_val]
+    train_part = train_shuffled[n_val:]
+    val_gold = {q["query_id"]: q["item_id"] for q in val}
+    return val, train_part, val_gold
