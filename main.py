@@ -32,10 +32,10 @@ ROOT = Path(__file__).resolve().parent
 DATA_DIR, OUT_DIR = ROOT / "data", ROOT / "outputs"
 LLM_DIR = OUT_DIR / "llm"
 
-STUDENT_ID = "STUDENT_ID"                     # Kaggle file name: <student id>_final.csv
+STUDENT_ID = "2026952043"                     # Kaggle file name: <student id>_final.csv
 GDRIVE_IDS = {                                # Google Drive file ids of our trained models (zip files)
-    "e5_large_ssl": "GDRIVE_ID_E5",
-    "ce_electra_ft": "GDRIVE_ID_ELECTRA",
+    "e5_large_ssl": "1SFGBvsmomHfdD_rJXOGquDJSpW5ji8Ch",
+    "ce_electra_ft": "1A4aZIXGGqlxL-kMp1R0KdjhIw0Lc4Axs",
 }
 
 SEED = 42
