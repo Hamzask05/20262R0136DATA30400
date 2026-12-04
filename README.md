@@ -3,16 +3,16 @@
 **Task.** Each test instance contains five reviews of the same product. For each instance, we return the
 10 most likely product IDs out of a catalog of 50,000 products. The metric is Recall@10.
 
-**Result.** This repository reproduces our best Kaggle submission: public Recall@10 = **0.78275**.
+**Result.** This repository reproduces our final Kaggle submission `2026952043_final.csv`: public Recall@10 = **0.78265**.
 
-Author: Hamza Skali (student ID 2026952043), Korea University exchange student, Polytech Paris-Saclay.
+Author: Hamza Skali (student ID 2026952043), Korea University exchange student, MEng @ Paris-Saclay.
 
 ---
 
 ## 1. Quick start: reproduce the submission in 5 steps (about 1 hour)
 
 This option uses our two trained models (downloaded automatically from Google Drive) and runs only the
-prediction. It produces exactly the file we submitted to Kaggle.
+prediction. It produces the file we submitted to Kaggle as our final submission.
 
 **Step 1 — Clone the repository**
 
@@ -106,8 +106,10 @@ output file or folder.
 | 8 | Self-training: continue training E5-syn for one epoch (learning rate 1e-5) on real + 8,000 synthetic + pseudo-labeled test queries | `e5_large_ssl/` | 1 h 15 |
 | 9 | Final prediction (same as the quick start) | `2026952043_final.csv` | 1 h |
 
-Option 1 reproduces our submission exactly. Retraining (option 2) can give very slightly different
-scores, because some GPU operations are not deterministic.
+Some GPU operations in half precision (fp16) are not deterministic. As a result, a rerun of option 1
+can change the order of a few candidates: in our own rerun, about 1% of the top-10 lists differed, with
+a negligible effect on the score (0.78265 vs. 0.78275 for the original run). Retraining every model
+(option 2) can give slightly larger differences.
 
 ---
 
