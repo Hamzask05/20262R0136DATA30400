@@ -5,7 +5,7 @@
 
 **Result.** This repository reproduces our final Kaggle submission `2026952043_final.csv`: public Recall@10 = **0.78265**.
 
-Author: Hamza Skali (student ID 2026952043), Korea University exchange student, MEng @ Paris-Saclay.
+Author: Hamza Skali (student ID 2026952043), Korea University exchange student, MEng @ Université Paris-Saclay.
 
 ---
 
