@@ -221,8 +221,11 @@ __marimo__/
 
 # --- Projet DATA304 ---
 data/
-outputs/
+outputs/*
+!outputs/llm/
 checkpoints/
 *.pt
 *.npy
 .DS_Store
+*.zip
+*.key
