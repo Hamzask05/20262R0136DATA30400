@@ -1,4 +1,4 @@
-"""BM25 retrieval with sparse matrices (moved from notebook 02)."""
+"""BM25 retrieval with sparse matrices (moved from notebook 02_bm25.ipynb)."""
 
 import re
 
