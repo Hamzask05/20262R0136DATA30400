@@ -220,7 +220,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 # --- Projet DATA304 ---
-data/
 outputs/*
 !outputs/llm/
 checkpoints/
@@ -229,3 +228,4 @@ checkpoints/
 .DS_Store
 *.zip
 *.key
+log_*.txt
