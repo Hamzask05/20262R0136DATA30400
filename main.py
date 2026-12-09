@@ -1,4 +1,4 @@
-"""DATA304 final project -- "Which Product Are These Reviews About?-- Korea Univeristy"
+"""DATA304 final project (Korea University) -- "Which Product Are These Reviews About?"
 
 Runs the whole pipeline that produced our best Kaggle submission.
 
