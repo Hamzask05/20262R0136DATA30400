@@ -21,17 +21,17 @@ git clone https://github.com/Hamzask05/20262R0136DATA30400.git
 cd 20262R0136DATA30400
 ```
 
-**Step 2 — Add the dataset**
+**Step 2 — Check the dataset**
 
-The dataset provided for the course is not included in this repository. Create a `data/` folder at the root
-of the repository and copy the three provided files into it:
+The dataset provided for the course is included in the `data/` folder of this repository (nothing to do):
 
 ```
 20262R0136DATA30400/
 └── data/
     ├── catalog.json
     ├── train_gold.json
-    └── test_queries.json
+    ├── test_queries.json
+    └── category_taxonomy.txt
 ```
 
 **Step 3 — Install the Python packages**
@@ -196,7 +196,7 @@ Details and results are in the report.
 │   └── bm25.py          BM25 with sparse matrices
 ├── outputs/llm/         GPT-4o mini prompts, outputs, call count and synthetic reviews
 ├── notebooks/           our experiments, in chronological order (Section 8)
-└── data/                (not included) the provided dataset, to be added (Step 2)
+└── data/                the provided dataset (catalog, training and test queries, category taxonomy)
 ```
 
 ---
